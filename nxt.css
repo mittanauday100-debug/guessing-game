@@ -1,0 +1,78 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.guess-image {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+.guess-image:hover {
+    transform: scale(1.05);
+    
+}
+.guess-heading {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    font-family: "Momo Trust Display", sans-serif;
+    margin-top: 20px;
+    font-weight: none;
+    text-transform: uppercase;
+    transition-property:transform;
+    transition-duration: 0.3s;
+}
+.guess-heading:hover{
+    transform: scale(1.05);
+}
+
+.bottom-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #196fc6;
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    margin-top: 10px;
+    height:100vh;
+    gap:15px
+}
+.guess-button{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color:#1c4aa0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.input-box{
+    height:50px;
+    padding: 10px;
+    text-align: center;
+    border:none;
+    font-size: 25px;
+}
+.last-line{
+    height: 60px;
+    width: 220px;
+    text-align: center;
+    padding-top: 15px;
+    font-size: large;
+}
+.heading{
+    font-family: "Momo Trust Display", sans-serif;
+    text-transform: uppercase;
+
+}

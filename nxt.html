@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/nxtproject/nxt.css">
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div>
+        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/guess-game-img.png" alt="guess game" class="guess-image">
+        <h1 class="guess-heading">Find the right number bewteen 1 to 100</h1>
+    </div>
+    <div class="bottom-section">
+        <h1 class="heading">Guess the number</h1>
+        <input type="text" placeholder="Enter the number" class="input-box" id="userInput">
+        <button class="guess-button" onclick="cheakGuess()">Guess</button>
+        <p class="last-line" id = "gameResult"></p>
+    </div>
+    <!-- Load script after HTML so DOM elements exist when script runs -->
+    <script src="nxt.js"></script>
+</body>
+</html>
