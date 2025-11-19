@@ -1,11 +1,7 @@
 let gameResult = document.getElementById("gameResult");
 let userInput = document.getElementById("userInput");
 let randomNumber = Math.ceil(Math.random() * 100);
-console.log(randomNumber);
-// Don't show result message until user clicks the button
-gameResult.textContent = "";
-// Expose function on window so inline onclick can call it
-window.cheakGuess = function cheakGuess() {
+function cheakGuess() {
   let guessedNumber = parseInt(userInput.value);
   if (guessedNumber > randomNumber) {
     gameResult.textContent = "Too High! Try Again.";
